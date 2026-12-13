@@ -1,0 +1,21 @@
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\bin\Debug\Digital Wallet.exe.config
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\bin\Debug\Digital Wallet.exe
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\bin\Debug\Digital Wallet.pdb
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital Wallet.csproj.AssemblyReference.cache
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Agent_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Bank_Account_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Bill_Payment.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Customer_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.KYC_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Main_Menu.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Merchant_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Mobile_Recharge.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Money_Transfer.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Properties.Resources.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Transaction_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Wallet_Card_Management.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital_Wallet.Wallet_Management_Form.resources
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital Wallet.csproj.GenerateResource.cache
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital Wallet.csproj.CoreCompileInputs.cache
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital Wallet.exe
+C:\Users\HP\Downloads\Digital_Wallet_Buttons_Fixed\Digital Wallet\obj\Debug\Digital Wallet.pdb
